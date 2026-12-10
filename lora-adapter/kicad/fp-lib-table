@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "lora_adapter")(type "KiCad")(uri "${KIPRJMOD}/lora_adapter.pretty")(options "")(descr "ESP32-C6-MINI-1 (Espressif) and E22-900M22S footprints"))
+)

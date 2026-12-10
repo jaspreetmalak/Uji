@@ -1,0 +1,1159 @@
+** Drc report for FINAL38d.kicad_pcb **
+** Created on 2026-12-02 07:18:44 **
+
+** Found 383 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(14.2148 mm, 1.6748 mm): Footprint R14
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.5688 mm, -10.5872 mm): Footprint C30
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-15.8896 mm, -10.2881 mm): Footprint TP2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.5688 mm, -6.1609 mm): Footprint C31
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.8956 mm, 5.2637 mm): Footprint L1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.9995 mm, 0.2991 mm): Footprint C10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.4970 mm, 4.7852 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(16.2724 mm, -8.3741 mm): Footprint J4
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(10.1474 mm, 15.4322 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-14.5139 mm, -14.5139 mm): Footprint H1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-5.9815 mm, 0.5383 mm): Footprint R6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-10.1474 mm, 12.4415 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.8989 mm, -2.8711 mm): Footprint C17
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.6563 mm, 9.9293 mm): Footprint C5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(8.2333 mm, -5.5030 mm): Footprint U5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(14.2148 mm, -0.7178 mm): Footprint C25
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-14.2148 mm, -10.2881 mm): Footprint TP1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.9141 mm, 5.9815 mm): Footprint C20
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(18.1626 mm, -4.0674 mm): Footprint C22
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.3491 mm, 3.3257 mm): Footprint R15
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-4.3067 mm, 0.0000 mm): Footprint C15
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.4204 mm, 1.6748 mm): Footprint R12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.4970 mm, 5.9815 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.8037 mm, 6.4600 mm): Footprint TP9
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-5.0843 mm, -9.6421 mm): Footprint C16
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-11.2241 mm, 0.7178 mm): Footprint D3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-9.3698 mm, 2.4644 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-17.3252 mm, -7.7759 mm): Footprint C11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.2056 mm, 0.4785 mm): Footprint C29
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.5688 mm, -8.3741 mm): Footprint L3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(16.3681 mm, 5.9815 mm): Footprint C8
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-5.2637 mm, 3.1104 mm): Footprint R10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(8.9511 mm, 9.0919 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-10.1474 mm, 15.4322 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.8037 mm, 8.4937 mm): Footprint TP10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(1.7733 mm, 1.0767 mm): Footprint C33
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.8037 mm, 4.4263 mm): Footprint TP8
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(14.2148 mm, 0.4785 mm): Footprint R13
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(9.4296 mm, 5.5030 mm): Footprint L2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.8956 mm, 0.0000 mm): Footprint D2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(14.5139 mm, 14.5139 mm): Footprint H3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(5.0033 mm, 2.8711 mm): Footprint C24
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.9141 mm, 3.5889 mm): Footprint U4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.9267 mm, 6.6993 mm): Footprint C19
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-10.6259 mm, -9.6421 mm): Footprint C13
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.7363 mm, -3.6487 mm): Footprint C23
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-4.3070 mm, 1.1960 mm): Footprint R5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(15.6863 mm, 3.4094 mm): Footprint R3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(11.3437 mm, 1.6748 mm): Footprint TP11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(8.2333 mm, 0.0000 mm): Footprint C28
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(15.8896 mm, -4.0674 mm): Footprint Y2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(0.0000 mm, -13.1593 mm): Footprint J5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(0.2393 mm, -6.8189 mm): Footprint U6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-14.0832 mm, 2.2251 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(0.0000 mm, 14.2957 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-16.3681 mm, 4.7852 mm): Footprint C4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.2056 mm, -0.7178 mm): Footprint C27
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-2.8711 mm, -9.6421 mm): Footprint C14
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.1474 mm, 12.4415 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.8037 mm, 0.3589 mm): Footprint TP6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-6.9385 mm, -4.7852 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-14.5139 mm, 14.5139 mm): Footprint H4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.0185 mm, 9.9293 mm): Footprint C6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.4970 mm, 9.0919 mm): Footprint C7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.2056 mm, 1.6748 mm): Footprint D4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.2519 mm, 3.3496 mm): Footprint C21
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-14.6933 mm, -3.8281 mm): Footprint TP3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(11.9538 mm, 0.3350 mm): Footprint R4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.8989 mm, -0.5981 mm): Footprint C18
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.4970 mm, 7.8956 mm): Footprint C3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(6.6781 mm, 1.0767 mm): Footprint C34
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(14.5139 mm, -14.5139 mm): Footprint H2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(11.6787 mm, 3.2300 mm): Footprint TP12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(1.2667 mm, 8.4444 mm): Footprint U7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-16.3681 mm, -3.8281 mm): Footprint TP4
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.8037 mm, 2.3926 mm): Footprint TP7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(4.4052 mm, 0.7178 mm): Footprint C32
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-17.3252 mm, -5.5030 mm): Footprint C12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.2056 mm, -1.9141 mm): Footprint C26
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.8037 mm, -1.6748 mm): Footprint TP5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.8956 mm, 1.1963 mm): Footprint R11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-14.6933 mm, -6.6993 mm): Footprint Y1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-7.2974 mm, -9.6421 mm): Footprint R7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.0859 mm, 10.7667 mm): Footprint C9
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.1213 mm, 3.6966 mm): Footprint R143
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-10.5063 mm, -1.6748 mm): Footprint C166
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.0859 mm, 6.8787 mm): Footprint C105
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(13.0544 mm, 6.9385 mm): Footprint U21
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(12.1213 mm, -3.6966 mm): Footprint R123
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-4.1870 mm, 16.2696 mm): Footprint R141
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-15.5307 mm, 3.8281 mm): Footprint RN143
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-18.2857 mm, -8.3741 mm): Footprint C164
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(12.5400 mm, -6.4600 mm): Footprint R122
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-2.2730 mm, 0.8972 mm): Footprint C151
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(4.8837 mm, 14.4752 mm): Footprint RN103
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(3.8070 mm, 16.9874 mm): Footprint TP21
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(12.3007 mm, 16.2696 mm): Footprint M1A
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-3.1104 mm, -2.2730 mm): Footprint C172
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.7194 mm, 1.0767 mm): Footprint RN142
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.3285 mm, -5.2637 mm): Footprint C130
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.0767 mm, -11.6041 mm): Footprint RN162
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.3252 mm, 9.0919 mm): Footprint M3B
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.3774 mm, 3.5889 mm): Footprint C149
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.3252 mm, 4.1870 mm): Footprint R101
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-2.7515 mm, -18.0430 mm): Footprint TP27
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.7304 mm, -9.4507 mm): Footprint C126
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.6150 mm, 16.1500 mm): Footprint C148
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-15.5307 mm, 1.4356 mm): Footprint RN141
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(4.1659 mm, 2.2730 mm): Footprint C112
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-3.6487 mm, -11.0179 mm): Footprint R163
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-10.3269 mm, 16.0304 mm): Footprint C142
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-17.4307 mm, -4.1870 mm): Footprint R161
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.6748 mm, 9.4507 mm): Footprint C146
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-6.5796 mm, 2.8711 mm): Footprint U13
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-3.5889 mm, -12.3219 mm): Footprint C169
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(2.2519 mm, 16.9874 mm): Footprint TP20
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.7304 mm, -11.7237 mm): Footprint C127
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-2.2730 mm, 3.1104 mm): Footprint C152
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(7.9941 mm, 16.2696 mm): Footprint M1C
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-6.9385 mm, 11.9989 mm): Footprint U23
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.5156 mm, 11.4844 mm): Footprint R102
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.5156 mm, 12.6807 mm): Footprint R104
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(15.5307 mm, -3.8281 mm): Footprint RN123
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(5.2426 mm, -17.3252 mm): Footprint R121
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.9267 mm, 6.5796 mm): Footprint U11
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-6.9385 mm, -17.3252 mm): Footprint M4C
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.3252 mm, 6.9385 mm): Footprint M3C
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-17.2056 mm, -1.6150 mm): Footprint C168
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(18.0430 mm, -1.1963 mm): Footprint TP22
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-12.3007 mm, -17.3252 mm): Footprint M4A
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-2.2730 mm, 5.2637 mm): Footprint C150
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.3269 mm, -17.0859 mm): Footprint C122
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-0.8972 mm, -2.2730 mm): Footprint C171
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.3774 mm, -17.7439 mm): Footprint C121
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(9.4296 mm, -18.2224 mm): Footprint C124
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(12.7793 mm, 1.6748 mm): Footprint C107
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-1.1963 mm, -18.0430 mm): Footprint TP26
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.6748 mm, 11.7237 mm): Footprint C147
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(6.3193 mm, 2.2730 mm): Footprint C110
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-13.8461 mm, -6.6324 mm): Footprint U24
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.7363 mm, 6.4600 mm): Footprint R144
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(17.3252 mm, -11.2452 mm): Footprint M2A
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.3285 mm, -3.1104 mm): Footprint C132
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(7.9941 mm, -11.9989 mm): Footprint U22
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(15.5307 mm, -1.4356 mm): Footprint RN121
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-9.4296 mm, 17.1669 mm): Footprint C144
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-6.8787 mm, 16.0304 mm): Footprint C145
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.7363 mm, -6.4600 mm): Footprint R124
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-3.8281 mm, -14.4752 mm): Footprint RN163
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(1.9528 mm, 2.2730 mm): Footprint C111
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-2.8711 mm, -6.5796 mm): Footprint U14
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(18.0430 mm, -2.7515 mm): Footprint TP23
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.6706 mm, -17.2056 mm): Footprint C128
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-17.7439 mm, -12.3219 mm): Footprint C161
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-6.4600 mm, -12.6807 mm): Footprint R164
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-17.2970 mm, -9.2713 mm): Footprint C162
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-6.4600 mm, -11.4844 mm): Footprint R162
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.2056 mm, 1.6150 mm): Footprint C108
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(4.6444 mm, 12.3219 mm): Footprint C109
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-10.1474 mm, -17.3252 mm): Footprint M4B
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-5.2637 mm, -2.2730 mm): Footprint C170
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(16.6919 mm, -6.3052 mm): Footprint M2C
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-17.3252 mm, 11.2452 mm): Footprint M3A
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.3285 mm, -0.8972 mm): Footprint C131
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-17.3604 mm, -6.8787 mm): Footprint C165
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-13.3774 mm, 16.6883 mm): Footprint C141
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.3774 mm, -3.5889 mm): Footprint C129
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(10.1474 mm, 16.2696 mm): Footprint M1B
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.5400 mm, 6.4600 mm): Footprint R142
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.5063 mm, 1.6748 mm): Footprint C106
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.4911 mm, 14.4752 mm): Footprint RN101
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-18.0430 mm, 2.7515 mm): Footprint TP25
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.7439 mm, 12.3219 mm): Footprint C101
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(12.7194 mm, -1.0767 mm): Footprint RN122
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(15.0030 mm, -10.5696 mm): Footprint M2B
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.9343 mm, -17.0859 mm): Footprint C125
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(17.0859 mm, 9.2713 mm): Footprint C102
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(4.7641 mm, 11.1256 mm): Footprint R103
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-1.4356 mm, -14.4752 mm): Footprint RN161
+[lib_footprint_issues]: The current configuration does not include the library 'drone_mini'.
+    Local override; Severity: warning
+    @(-18.0430 mm, 1.1963 mm): Footprint TP24
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(-12.7793 mm, -1.6748 mm): Footprint C167
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.1322 mm, 11.6041 mm): Footprint RN102
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.6352 mm, -2.8711 mm): Footprint U12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(18.2224 mm, 8.3741 mm): Footprint C104
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.1266 mm, 1.1963 mm): Track [VBAT] on F.Cu, length 0.3488 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.8750 mm, 2.3250 mm): Track [VBAT] on F.Cu, length 0.5657 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.9250 mm, 0.6250 mm): Track [VBAT] on F.Cu, length 0.0500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.1403 mm, -1.2931 mm): Track [VBAT] on SIG2, length 0.3732 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.5597 mm, -0.7125 mm): Track [VBAT] on SIG2, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.6653 mm, -1.9264 mm): Track [VBAT] on SIG2, length 0.2239 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.3250 mm, 1.2750 mm): Track [VBAT] on SIG3, length 0.3536 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-16.9153 mm, -9.0514 mm): Track [VBAT] on B.Cu, length 0.1056 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.8250 mm, -1.4750 mm): Track [GND] on SIG3, length 0.6500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(0.2750 mm, -3.7250 mm): Track [GND] on SIG3, length 0.1000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-6.2014 mm, 2.4014 mm): Track [GND] on SIG3, length 0.5806 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-5.7250 mm, -2.6750 mm): Track [GND] on PWR, length 2.2500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-12.6870 mm, 1.7145 mm): Track [+3V3] on F.Cu, length 0.4616 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.0292 mm, 8.2069 mm): Track [+3V3] on F.Cu, length 0.7389 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(0.4486 mm, -1.1875 mm): Track [+3V3] on F.Cu, length 0.5971 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-11.3774 mm, 9.6189 mm): Track [+3V3] on F.Cu, length 2.6521 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-11.0843 mm, -9.3325 mm): Track [+3V3] on F.Cu, length 0.5456 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(9.4750 mm, 8.0750 mm): Track [+3V3] on SIG2, length 0.3536 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-1.9792 mm, -0.0264 mm): Track [+3V3] on PWR, length 0.2986 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.7236 mm, -1.0819 mm): Track [+3V3] on PWR, length 0.2239 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-9.5264 mm, -3.7208 mm): Track [+3V3] on B.Cu, length 1.1196 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.4750 mm, -1.1750 mm): Track [+3V3] on B.Cu, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.8236 mm, -6.1486 mm): Track [+3V3] on B.Cu, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-5.0985 mm, -11.0033 mm): Track [+3V3] on B.Cu, length 0.8643 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.1089 mm, -12.3218 mm): Track [+3V3] on B.Cu, length 0.9398 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.8134 mm, -4.7571 mm): Track [+3V3] on B.Cu, length 0.2939 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.5299 mm, 13.3533 mm): Track [+3V3] on B.Cu, length 0.8543 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-16.9922 mm, -0.8893 mm): Track [+5V] on PWR, length 1.0121 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.4042 mm, -0.0792 mm): Track [+5V] on PWR, length 1.6361 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-13.3425 mm, -1.6050 mm): Track [+5V] on PWR, length 0.7862 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(0.7125 mm, 9.1042 mm): Track [VBUS] on SIG3, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-7.3250 mm, 2.4750 mm): Track [VBAT_SENSE] on F.Cu, length 0.4000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-11.8320 mm, -1.3262 mm): Track [VBAT_SENSE] on F.Cu, length 0.2892 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-5.7750 mm, 1.9750 mm): Track [VBAT_SENSE] on F.Cu, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-6.2750 mm, 1.8750 mm): Track [VBAT_SENSE] on F.Cu, length 0.1000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-12.5703 mm, -0.5789 mm): Track [VBAT_SENSE] on F.Cu, length 0.2323 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.5625 mm, 1.3986 mm): Track [VBAT_SENSE] on SIG2, length 0.5971 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.2903 mm, -0.7125 mm): Track [VBAT_SENSE] on SIG2, length 1.2139 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.4069 mm, -2.1903 mm): Track [VBAT_SENSE] on SIG2, length 0.2239 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.1250 mm, -1.1250 mm): Track [VBAT_SENSE] on PWR, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.1847 mm, -2.1375 mm): Track [VBAT_SENSE] on PWR, length 0.9703 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.9479 mm, -0.1484 mm): Track [VBAT_SENSE] on B.Cu, length 0.3580 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.1421 mm, 1.1211 mm): Track [VBAT_SENSE] on B.Cu, length 0.3773 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-1.1347 mm, -2.7708 mm): Track [VBAT_SENSE] on B.Cu, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.6597 mm, -3.1403 mm): Track [VBAT_SENSE] on B.Cu, length 0.2639 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-12.8989 mm, -0.1182 mm): Track [FC_NRST] on F.Cu, length 0.4611 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-7.3625 mm, -7.6264 mm): Track [FC_BOOT0] on GND, length 0.2986 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.0200 mm, -6.1052 mm): Track [FC_SWDIO] on F.Cu, length 0.3951 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-11.7085 mm, -6.7395 mm): Track [FC_SWDIO] on GND, length 4.8313 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.7259 mm, -10.3105 mm): Track [FC_SWDIO] on PWR, length 0.1315 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-17.3999 mm, -8.8977 mm): Track [FC_SWCLK] on SIG3, length 1.0339 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.8736 mm, -1.8208 mm): Track [USB_DP] on GND, length 0.3694 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-1.0819 mm, -0.9764 mm): Track [USB_DP] on GND, length 0.3167 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.9236 mm, -1.8736 mm): Track [USB_DP] on GND, length 0.8210 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.8736 mm, 1.6625 mm): Track [USB_DP] on SIG2, length 3.4833 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-1.3250 mm, -1.0250 mm): Track [USB_DP] on SIG3, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.0250 mm, -1.1750 mm): Track [USB_DP] on SIG3, length 0.2000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.4750 mm, -2.9250 mm): Track [USB_DP] on PWR, length 0.1000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.3750 mm, -2.7750 mm): Track [USB_DP] on PWR, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-6.7750 mm, 2.0250 mm): Track [IMU_MISO] on F.Cu, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-6.7250 mm, 2.0250 mm): Track [IMU_MISO] on F.Cu, length 0.0500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.5097 mm, -1.1347 mm): Track [IMU_INT] on F.Cu, length 0.2639 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.6708 mm, 3.1403 mm): Track [+3V3_IMU] on F.Cu, length 0.4479 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.7898 mm, 4.6637 mm): Track [+3V3_IMU] on F.Cu, length 0.0794 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.2750 mm, -2.3750 mm): Track [IMU_SCK] on SIG3, length 0.0500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-9.2625 mm, -2.4014 mm): Track [IMU_SCK] on SIG3, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.0250 mm, -3.3750 mm): Track [IMU_SCK] on SIG3, length 0.4000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-7.5736 mm, -2.2431 mm): Track [IMU_SCK] on PWR, length 1.9000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-1.8736 mm, 2.0319 mm): Track [IMU_SCK] on PWR, length 0.5278 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-5.5250 mm, 0.0750 mm): Track [IMU_MOSI] on SIG2, length 0.1414 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-11.4792 mm, -7.5208 mm): Track [LED_FC1] on F.Cu, length 0.5806 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-11.7958 mm, -2.1903 mm): Track [LED_FC1] on SIG2, length 0.1493 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-15.6486 mm, -4.1431 mm): Track [LED_FC2] on F.Cu, length 1.1942 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-18.1819 mm, -4.9875 mm): Track [LED_FC2] on F.Cu, length 0.3732 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-16.7042 mm, -3.2986 mm): Track [LED_FC2] on GND, length 1.2667 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-17.9708 mm, -3.2986 mm): Track [LED_FC2] on B.Cu, length 0.8957 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-14.8296 mm, -1.2134 mm): Track [UART2_TX] on PWR, length 2.0423 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-15.9018 mm, -0.1936 mm): Track [UART2_RX] on F.Cu, length 0.3401 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-14.9097 mm, -0.3958 mm): Track [UART2_RX] on SIG2, length 1.1083 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.3486 mm, -1.2403 mm): Track [UART3_TX] on F.Cu, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-7.8903 mm, 2.5069 mm): Track [UART3_TX] on F.Cu, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-5.4250 mm, -0.0250 mm): Track [UART3_TX] on F.Cu, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-5.8902 mm, -1.4269 mm): Track [UART3_TX] on F.Cu, length 0.4019 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.0750 mm, -1.0750 mm): Track [UART3_TX] on GND, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-6.5181 mm, -1.2403 mm): Track [UART3_TX] on SIG2, length 1.4778 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.2486 mm, -0.2903 mm): Track [UART3_TX] on SIG2, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-14.7299 mm, 8.1260 mm): Track [UART3_TX] on SIG3, length 10.6244 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-3.5625 mm, -1.1347 mm): Track [UART3_TX] on SIG3, length 0.3732 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.6708 mm, -1.9264 mm): Track [UART3_TX] on SIG3, length 0.3732 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.7181 mm, -1.7153 mm): Track [UART3_TX] on SIG3, length 0.4478 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-10.2125 mm, 5.6208 mm): Track [UART3_RX] on F.Cu, length 0.5225 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(12.3764 mm, -8.5236 mm): Track [ESP_RF] on F.Cu, length 1.5833 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.0250 mm, -8.6250 mm): Track [ESP_EN] on SIG2, length 0.2121 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.5250 mm, -3.1250 mm): Track [ESP_BOOT] on F.Cu, length 0.2121 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.7250 mm, -3.2750 mm): Track [ESP_BOOT] on GND, length 0.0500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.5750 mm, -4.9250 mm): Track [ESP_BOOT] on GND, length 0.6500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.4042 mm, -12.3236 mm): Track [CAM_RESET] on F.Cu, length 0.2376 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.4708 mm, -8.0486 mm): Track [CAM_RESET] on F.Cu, length 0.2239 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(6.3597 mm, -8.9986 mm): Track [CAM_RESET] on SIG2, length 1.9000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(6.4517 mm, -10.6240 mm): Track [CAM_SIOD] on F.Cu, length 0.3822 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.9264 mm, -12.9569 mm): Track [CAM_HREF] on F.Cu, length 0.2986 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.7208 mm, -9.8431 mm): Track [CAM_HREF] on F.Cu, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.1066 mm, -8.5687 mm): Track [CAM_Y4] on F.Cu, length 0.6764 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.7764 mm, -12.3236 mm): Track [CAM_Y4] on SIG2, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.4625 mm, -9.9486 mm): Track [CAM_Y5] on PWR, length 2.2694 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.7841 mm, -13.0812 mm): Track [CAM_Y5] on PWR, length 1.7976 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.0792 mm, -10.5292 mm): Track [CAM_Y5] on B.Cu, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-2.8236 mm, -10.0014 mm): Track [CAM_Y2] on F.Cu, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.7736 mm, -8.1542 mm): Track [CAM_Y2] on F.Cu, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.9847 mm, -8.9986 mm): Track [CAM_Y6] on PWR, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.9847 mm, -9.0514 mm): Track [CAM_Y6] on PWR, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.6653 mm, -7.6264 mm): Track [CAM_Y6] on PWR, length 0.2239 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-4.7764 mm, -13.4847 mm): Track [CAM_PCLK] on F.Cu, length 0.6718 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.0903 mm, -7.9958 mm): Track [CAM_PCLK] on GND, length 0.2986 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-5.1250 mm, -8.0250 mm): Track [CAM_PCLK] on SIG2, length 1.4142 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.7736 mm, -7.0986 mm): Track [CAM_PCLK] on SIG2, length 0.3694 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.7208 mm, -6.8875 mm): Track [CAM_PCLK] on SIG2, length 0.1493 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.2486 mm, -6.1486 mm): Track [CAM_PCLK] on SIG2, length 0.4750 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.2431 mm, -13.1153 mm): Track [CAM_PCLK] on SIG2, length 1.0028 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-1.0750 mm, -6.9750 mm): Track [CAM_PCLK] on SIG2, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.0403 mm, -7.6264 mm): Track [CAM_PWDN] on PWR, length 1.4928 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.9875 mm, -9.2625 mm): Track [CAM_PWDN] on PWR, length 2.1645 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.4569 mm, -11.0569 mm): Track [CAM_PWDN] on PWR, length 0.2111 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.1986 mm, -6.3597 mm): Track [CAM_XCLK] on SIG3, length 0.1056 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.8792 mm, -8.2069 mm): Track [CAM_XCLK] on SIG3, length 1.4928 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.9819 mm, -9.8958 mm): Track [CAM_Y9] on GND, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.4259 mm, -13.6595 mm): Track [CAM_Y9] on SIG2, length 0.6858 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.5498 mm, -1.7045 mm): Track [CAM_Y7] on F.Cu, length 0.3249 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.6067 mm, -12.0042 mm): Track [CAM_Y7] on SIG3, length 1.0894 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.7708 mm, -3.8264 mm): Track [CAM_Y7] on PWR, length 0.5278 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.8250 mm, -5.2750 mm): Track [CAM_Y7] on B.Cu, length 0.2121 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.0940 mm, -0.8342 mm): Track [ESP_USB_DM] on F.Cu, length 0.3844 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.7736 mm, -3.5097 mm): Track [ESP_USB_DM] on F.Cu, length 0.1056 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(3.7736 mm, -2.1903 mm): Track [ESP_USB_DP] on F.Cu, length 0.1583 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(7.4445 mm, 0.4794 mm): Track [ESP_USB_DP] on F.Cu, length 0.0668 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(6.1667 mm, -0.7316 mm): Track [ESP_USB_DP] on F.Cu, length 0.4858 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.6809 mm, -0.7316 mm): Track [ESP_USB_DP] on F.Cu, length 0.7415 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.3542 mm, -3.5097 mm): Track [ESP_USB_DP] on SIG3, length 0.2111 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.6181 mm, -1.3458 mm): Track [ESP_USB_DP] on SIG3, length 1.0449 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.6181 mm, -1.3986 mm): Track [ESP_USB_DP] on SIG3, length 0.3694 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.1958 mm, -2.8236 mm): Track [LED_ESP] on SIG3, length 0.3732 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.9250 mm, -2.4750 mm): Track [FC_RX1] on SIG2, length 4.6000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.2750 mm, -4.5750 mm): Track [FC_RX1] on SIG3, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.7750 mm, -4.3750 mm): Track [FC_RX1] on SIG3, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(15.7845 mm, -3.8084 mm): Track [ESP_XN] on F.Cu, length 0.4005 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(13.7363 mm, -3.1687 mm): Track [ESP_XN] on F.Cu, length 0.4286 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.7681 mm, -7.2042 mm): Track [CAM_2V8] on F.Cu, length 0.4478 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.0750 mm, -2.6750 mm): Track [CAM_2V8] on F.Cu, length 0.1500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.6250 mm, -12.4250 mm): Track [CAM_2V8] on F.Cu, length 0.0500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(0.6250 mm, -10.9176 mm): Track [CAM_2V8] on F.Cu, length 1.8518 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.5153 mm, -2.4014 mm): Track [CAM_2V8] on GND, length 0.5278 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(0.2750 mm, -2.8250 mm): Track [CAM_2V8] on SIG2, length 0.2121 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.6653 mm, -3.2458 mm): Track [CAM_1V2] on SIG3, length 0.4222 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.9819 mm, -5.0403 mm): Track [CAM_1V2] on SIG3, length 0.5225 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-1.3592 mm, 6.5360 mm): Track [ESC1_NRST] on GND, length 0.9675 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.1375 mm, 11.2681 mm): Track [ESC1_BEMF_C] on F.Cu, length 1.9000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.0319 mm, 9.9486 mm): Track [ESC1_BEMF_B] on SIG2, length 3.8000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.9792 mm, 9.9486 mm): Track [ESC1_BEMF_B] on SIG3, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.7708 mm, 15.8069 mm): Track [ESC1_BEMF_A] on SIG3, length 0.8444 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.9264 mm, 15.8069 mm): Track [ESC1_BEMF_A] on B.Cu, length 0.8444 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.7948 mm, 4.8003 mm): Track [ESC1_INHC] on B.Cu, length 1.3838 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(6.6107 mm, 13.6059 mm): Track [ESC1_SWDIO] on GND, length 5.0734 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.5014 mm, -2.6653 mm): Track [MOTOR1] on SIG2, length 1.0028 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.5542 mm, -3.6681 mm): Track [MOTOR1] on SIG3, length 0.1493 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.9264 mm, -0.9764 mm): Track [MOTOR1] on SIG3, length 0.6861 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(0.2903 mm, -1.7153 mm): Track [MOTOR1] on SIG3, length 0.2111 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.8172 mm, 10.1492 mm): Track [MOTOR1] on SIG3, length 4.0995 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(11.0225 mm, 3.8510 mm): Track [ESC1_AVDD] on B.Cu, length 0.2354 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.5299 mm, 14.7655 mm): Track [ESC1_OUTC] on PWR, length 1.0557 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(11.0569 mm, 0.0264 mm): Track [ESC2_NRST] on PWR, length 0.2239 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(13.9038 mm, -2.1619 mm): Track [ESC2_BEMF_B] on PWR, length 0.6013 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.5944 mm, -2.5871 mm): Track [ESC2_BEMF_B] on PWR, length 0.1287 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(14.1295 mm, -2.3876 mm): Track [ESC2_BEMF_B] on B.Cu, length 0.3192 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(11.7958 mm, -1.3458 mm): Track [ESC2_BEMF_A] on F.Cu, length 0.4750 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(16.2807 mm, -1.9356 mm): Track [ESC2_BEMF_A] on B.Cu, length 0.4539 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.3042 mm, -3.2458 mm): Track [ESC2_INLC] on SIG2, length 0.0528 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.2514 mm, -9.5792 mm): Track [ESC2_INLC] on SIG2, length 0.2239 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.2514 mm, -3.2458 mm): Track [ESC2_INLC] on SIG2, length 0.5225 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.5250 mm, -8.9750 mm): Track [ESC2_NSLEEP] on B.Cu, length 0.1414 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(7.9958 mm, -7.7847 mm): Track [ESC2_NSLEEP] on B.Cu, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.1542 mm, -8.6292 mm): Track [ESC2_NSLEEP] on B.Cu, length 0.2986 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(18.1290 mm, -1.8165 mm): Track [ESC2_SWDIO] on SIG2, length 0.2629 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(14.4875 mm, -0.6069 mm): Track [ESC2_SWDIO] on SIG2, length 1.0449 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(12.6931 mm, -6.7292 mm): Track [ESC2_SWDIO] on SIG2, length 2.5377 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(11.4250 mm, -9.4250 mm): Track [MOTOR2] on GND, length 0.2000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.1750 mm, -7.2250 mm): Track [MOTOR2] on PWR, length 0.7778 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(1.1875 mm, -1.4514 mm): Track [MOTOR2] on PWR, length 0.5278 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(-0.4750 mm, -3.0750 mm): Track [MOTOR2] on PWR, length 0.0500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(11.2250 mm, -9.4250 mm): Track [MOTOR2] on PWR, length 1.0607 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(6.3250 mm, -8.5750 mm): Track [MOTOR2] on PWR, length 0.3500 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(5.6208 mm, -7.6792 mm): Track [ESC2_AVDD] on SIG2, length 0.1056 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.4181 mm, -7.6264 mm): Track [ESC2_AVDD] on SIG2, length 0.3732 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.6819 mm, -8.1014 mm): Track [ESC2_AVDD] on SIG2, length 0.0746 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.7750 mm, -8.5250 mm): Track [ESC2_AVDD] on PWR, length 1.2000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(8.7250 mm, -8.6250 mm): Track [ESC2_AVDD] on B.Cu, length 0.2000 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(2.7304 mm, -11.2437 mm): Track [ESC2_AVDD] on B.Cu, length 0.7103 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(4.8719 mm, -12.0258 mm): Track [ESC2_AVDD] on B.Cu, length 0.3355 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(16.1764 mm, -3.9847 mm): Track [ESC2_OUTC] on SIG2, length 1.1196 mm
+[track_dangling]: Track has unconnected end
+    Local override; Severity: warning
+    @(16.1236 mm, -1.7681 mm): Track [ESC2_OUTC] on SIG2, length 0.1493 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

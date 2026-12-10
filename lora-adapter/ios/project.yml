@@ -1,0 +1,22 @@
+# XcodeGen spec: `brew install xcodegen && xcodegen` in this folder makes Link.xcodeproj.
+# (Or make a new iOS App project in Xcode named Link and add the files in Link/.)
+name: Link
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Link:
+    type: application
+    platform: iOS
+    sources: [Link]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.link
+        SWIFT_VERSION: "5.9"
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Link uses Bluetooth to talk to your LoRa radio stick and fly the drone."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic

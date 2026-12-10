@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# KiCad local state, caches and backups
+*.kicad_prl
+fp-info-cache
+*.lck
+*-bak
+*-backups/
+_autosave-*
+~*
+*_backup.kicad_pcb
+
+# Autorouter exchange files and logs
+*.dsn
+*.ses
+*.log
+
+.DS_Store

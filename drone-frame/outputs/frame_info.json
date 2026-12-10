@@ -1,0 +1,9 @@
+{
+ "prop_d": 55.9,
+ "r_motor": 49.45,
+ "diag": 98.9,
+ "g_printed_PA12": 7.72,
+ "g_cf_2mm": 8.23,
+ "g_canopy_TPU": 3.88,
+ "note": "weights from mesh volume (PA12 1.01, CF 1.6, TPU 1.21 g/cm3)"
+}

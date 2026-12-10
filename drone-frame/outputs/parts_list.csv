@@ -1,0 +1,8 @@
+item,qty,pick,price_usd,source,checked
+Motors,1 set of 4,BETAFPV 1103 10500KV (2S; 3.5 g each; 1.5 mm shaft; M1.4 screws; 6.6 mm mount),35.99,betafpv.com/products/1103-brushless-motors-aquila20,yes (Dec 2 2026)
+Props,12-pack,Gemfan 2218 3-blade 1.5 mm shaft (55.9 mm disk; 2.32 g per set of 4),6.99,betafpv.com/products/gemfan-2218-3-blade-propellers-1-5mm-shaft,yes (Dec 2 2026)
+Battery,2,GNB (Gaoneng) 2S 450 mAh 80C XT30 (14 x 17 x 61 mm; ~28 g),19.98,racedayquads.com (9.99 each; Pyrodrone lists the HV version at 10.99 but out of stock),yes (Dec 2 2026)
+Frame (printed),1,frame_printed_PA12.stl in MJF PA12 nylon (~7.7 g),~2.12 material,jlc3dp.com news page lists MJF-PA12 at 0.275/g; minimum order and shipping not checked,partly
+Canopy (printed),1,canopy_TPU.stl in TPU (~3.9 g),not checked,JLC3DP TPU price not checked,no
+Alt frame (carbon),1,frame_carbon_2mm.dxf cut from 2 mm carbon plate (~8.2 g),not checked,any carbon CNC service,no
+Hardware,1 lot,4x M2x5 nylon standoffs (F-F); 4x M2x6 + 3x M2x10 + 1x M2x8 screws; 16x M1.4x5 screws (M1.4x4 for carbon); 10 mm battery strap; anti-slip pad; XT30 pigtail; 2.4 GHz U.FL pigtail antenna,~10-15 estimate,not checked,no
